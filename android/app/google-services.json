@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "140698781858",
+    "project_id": "projek-akhir-7ad94",
+    "storage_bucket": "projek-akhir-7ad94.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:140698781858:android:cabdd9a3fbafed1b9ceffb",
+        "android_client_info": {
+          "package_name": "com.example.magang"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIVBZ8Cc5x-VSVRPO_1oU9U-7ngvptXTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
